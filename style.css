@@ -1,0 +1,36 @@
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+button,
+input {
+  transition: all 0.2s ease;
+}
+
+button:focus,
+input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(251, 146, 60, 0.25);
+}
+
+img {
+  display: block;
+}
+
+.banner-scroll img {
+  animation: scrollUp 15s linear infinite;
+  transform: translateY(0);
+}
+
+@keyframes scrollUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-15%);
+  }
+}
